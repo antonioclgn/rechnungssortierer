@@ -222,7 +222,7 @@ def zielordner(rechnung):
     name = f"{datum or 'ohne Datum'}_{haendler}_{summe}"
     if pruefgrund(rechnung):
         return freier_pfad(ABLAGE / "_Pruefen" / name)
-    return freier_pfad(ABLAGE / str(datum.year) / rechnung.bereich / name)
+    return freier_pfad(ABLAGE / f"Rechnungen {datum.year}" / rechnung.bereich / name)
 
 
 def info_text(rechnung):

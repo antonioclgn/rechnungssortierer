@@ -4,7 +4,7 @@ Du leitest Rechnungen an ein eigenes Gmail-Postfach weiter. Der Raspberry Pi hol
 
 ```
 Rechnungen/
-  2027/
+  Rechnungen 2027/
     Gewerbe/
       2027-01-14_Logitech_89,90/
         rechnung.pdf
