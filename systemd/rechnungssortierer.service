@@ -1,0 +1,14 @@
+[Unit]
+Description=Rechnungen aus Gmail abholen und einsortieren
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=<benutzer>
+WorkingDirectory=<ordner>
+Environment=TZ=Europe/Berlin
+# Das Minus davor: Ist GitHub nicht erreichbar, läuft der vorhandene Stand weiter.
+ExecStartPre=-/bin/bash <ordner>/update.sh
+ExecStart=<ordner>/.venv/bin/python rechnungssortierer.py
+TimeoutStartSec=30min

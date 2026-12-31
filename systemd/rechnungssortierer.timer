@@ -1,0 +1,8 @@
+[Unit]
+Description=Alle 10 Minuten nach neuen Rechnungen schauen
+
+[Timer]
+OnCalendar=*:0/10
+
+[Install]
+WantedBy=timers.target

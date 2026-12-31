@@ -1,0 +1,8 @@
+# Zugangsdaten und Persönliches bleiben auf dem Gerät
+.env
+meine_situation.md
+
+.venv/
+__pycache__/
+testausgabe/
+testbelege/
